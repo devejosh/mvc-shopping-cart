@@ -28,6 +28,10 @@ def contact():
     route = route_controller()
     return route.contact()
 
+@app.route('/admin')
+def admin():
+    route = route_controller()
+    return route.admin()
 
 @app.route('/cart')
 def cart(): 
