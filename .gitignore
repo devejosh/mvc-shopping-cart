@@ -1,9 +1,9 @@
 __pycache__/
 app/__pycache__
 data/cart.json
-dockerfile  
-requirements.txt
+dockerfile
 app/models/__pycache__/
 logs/
 error.log
 .env
+.idea
