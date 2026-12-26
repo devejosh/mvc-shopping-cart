@@ -7,8 +7,14 @@ config_data = Config()
 
 
 class route_controller:  
-    def contact():
+    def contact(self):
         try : 
             return render_template('contact.html')
         except FileNotFoundError:
-            return render_template(config_data.ERROR_404)
+            return render_template('404.html')
+
+    def admin(self):
+        try :
+            return render_template('admin.html')
+        except FileNotFoundError :
+            return render_template('404.html')
